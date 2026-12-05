@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <style>
+    body {
+      background-image: url("graphics/Twinkling-stars.gif");
+      background-repeat: repeat;
+      background-attachment: fixed;
+      background-size: auto;
+    }
+  </style>
+  <body>
+    <hr class="image-divider2" />
+    <div id="homeDiv">
+      <h1>Here's a challenge!</h1>
+      <p>I can help you if you get stuck!</p>
+      <div class="pdf-container">
+        <iframe
+          id="pdfViewer"
+          src="Happy 3 Years! - Crossword Labs.pdf"
+          title="PDF document"
+        >
+        </iframe>
+
+        <button onclick="printPDF()">Print PDF</button>
+      </div>
+
+      <script>
+        function printPDF() {
+          const pdf = document.getElementById("pdfViewer");
+          pdf.contentWindow.focus();
+          pdf.contentWindow.print();
+        }
+      </script>
+    </div>
+    <hr class="image-divider2" />
+    <script src="hearts.js"></script>
+  </body>
+</html>
