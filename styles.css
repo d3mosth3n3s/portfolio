@@ -17,12 +17,17 @@ body {
     place-items: center;
 
     height: auto;
-    background-color: rgba(244, 234, 255, 0.799);
     max-width: 1000px;
     min-height: 50vh;
     margin: 0 auto;
     padding: 30px;
     box-sizing: border-box;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-image: url("graphics/gridpink.png");
+    background-repeat: repeat;
+    background-attachment: fixed;
+    background-size: auto;
 }
 
 .mosaic {
